@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malena Mazza – Fashion Photographer</title>
+<meta name="description" content="Malena Mazza, fotografa di moda: fashion, still life, beauty.">
+<meta name="author" content="Malena Mazza">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{--row:clamp(200px,24vw,420px);color-scheme:light;--bg:#fff;--ink:#111;--mute:#8a8a8a;--line:#e6e6e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,Futura,"Century Gothic",Helvetica,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{padding:30px max(4vw,16px) 6px;text-align:center}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(14px,3vw,40px)}
+nav{margin-top:14px}
+nav a{display:inline-flex;flex-direction:column;align-items:center;padding:10px 2px;text-decoration:none;font-size:13.5px;letter-spacing:.03em;color:var(--ink);font-weight:300}
+nav a::after{content:attr(data-t);height:0;visibility:hidden;overflow:hidden;font-weight:500}
+nav a:hover,nav a:focus-visible,nav a[aria-current=page]{font-weight:500}
+a:focus-visible,button:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.firma{display:block;margin:0 auto;width:min(760px,88vw)}
+.firma{position:relative;text-decoration:none}
+.firma img{display:block;width:100%;height:auto}
+main{padding:clamp(20px,3vw,40px) max(2.4vw,10px) 60px}
+.view[hidden]{display:none}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:flex-start}
+.tile{flex:none;display:block;padding:0;border:0;background:#f3f3f3;cursor:zoom-in;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tile img{display:block;width:100%;height:100%;object-fit:fill;pointer-events:none;-webkit-user-drag:none;transition:opacity .4s}
+.tile img.wait{opacity:0}
+.tile:hover img{opacity:.88}
+#lb img{-webkit-user-drag:none;-webkit-touch-callout:none}
+.text{max-width:720px;margin:0 auto;padding:0 6px}
+.text h1{font-weight:300;font-size:clamp(30px,4vw,42px);line-height:1.1;margin:10px 0 28px;text-align:center}
+.text h2{font-weight:400;font-size:17px;margin:44px 0 12px}
+.text p{margin:0 0 16px}
+.text ul{list-style:none;padding:0;margin:0}
+.text li{padding:8px 0;border-bottom:1px solid var(--line)}
+.text li span{color:var(--mute)}
+details{margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;color:var(--mute);padding:6px 0}
+.note{font-size:13px;color:var(--mute);text-align:center;margin:30px auto 0}
+.contact{text-align:center}
+.contact .big{font-size:clamp(20px,2.6vw,26px);margin:6px 0}
+.contact .big a{text-decoration:none;border-bottom:1px solid var(--line)}
+.social{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:34px}
+.social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:var(--mute);transition:color .2s}
+.social a:hover,.social a:focus-visible{color:var(--ink)}
+.social svg{width:22px;height:22px;fill:currentColor}
+footer{text-align:center;font-size:13px;color:var(--mute);padding:20px 16px 40px}
+#lb{position:fixed;inset:0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:56px 64px 22px;z-index:10}
+#lb[hidden]{display:none}
+#lb img{max-width:min(100%,1400px);max-height:calc(100vh - 230px);object-fit:contain;flex:none}
+#lb button{position:absolute;background:none;border:0;font:300 34px/1 Jost,sans-serif;color:var(--ink);width:56px;height:56px;cursor:pointer}
+#lb .x{top:6px;right:8px;font-size:30px}
+#lb .p{left:4px;top:calc(50% - 60px)}#lb .n{right:4px;top:calc(50% - 60px)}
+.cap{width:min(100%,640px);min-height:70px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.cap h2{margin:0;font-weight:500;font-size:16px;line-height:1.3}
+.cap p{margin:0;font-size:14px;line-height:1.5;color:#444;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cap .vuoto{color:#bbb}
+@media (max-width:600px){#lb{padding:56px 12px 16px}#lb img{max-height:calc(100vh - 250px)}#lb .p,#lb .n{top:auto;bottom:10px}}
+@media (prefers-reduced-motion:reduce){.tile img{transition:none}.tile:hover img{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="firma" href="#fashion" aria-label="Malena Mazza, torna a Fashion"><img src="img/firma.png" alt="Malena Mazza" width="1400" height="245"></a>
+  <nav aria-label="Sezioni del sito"><ul>
+    <li><a href="#fashion" data-v="fashion" data-t="Fashion">Fashion</a></li>
+    <li><a href="#still-life" data-v="still-life" data-t="Still Life">Still Life</a></li>
+    <li><a href="#beauty" data-v="beauty" data-t="Beauty">Beauty</a></li>
+    <li><a href="#bio" data-v="bio" data-t="Bio">Bio</a></li>
+    <li><a href="#press" data-v="press" data-t="Press">Press</a></li>
+    <li><a href="#contatti" data-v="contatti" data-t="Contatti">Contatti</a></li>
+  </ul></nav>
+</header>
+
+<main>
+  <section class="view" id="v-fashion" aria-label="Fashion"><div class="grid" data-set="fashion"></div></section>
+  <section class="view" id="v-still-life" aria-label="Still Life" hidden><div class="grid" data-set="still-life"></div></section>
+  <section class="view" id="v-beauty" aria-label="Beauty" hidden><div class="grid" data-set="beauty"></div></section>
+
+  <section class="view text" id="v-bio" hidden>
+    <h1>Bio</h1>
+    <p>Malena Mazza è una delle rare fotografe in grado di trasformare i moltissimi lavori redazionali e pubblicitari in opere d'arte, rendendole così indimenticabili, un notevole plus per i clienti.</p>
+    <p>Frequenta la Scuola di Cinema ed è assistente di importanti registi in ambito cinematografico, come Michelangelo Antonioni, i fratelli Paolo e Vittorio Taviani ed Ermanno Olmi.</p>
+    <p>Si avvicina poi alla fotografia, dimensione perfetta per mettere in pratica i suoi progetti sulla mutazione estetica e socioculturale del femminile negli ultimi decenni, guardandola come forma d'arte e prediligendo il colore. Esercita il suo punto di vista ironico e dissacrante, che mette l'accento sulla stridente dicotomia degli aspetti femminili: la donna che nella quotidianità si divide tra lavoro, famiglia, figli, spesa e pulizie, ma che deve anche essere sempre perfetta, glamour e sexy, come vuole la società, altrimenti diventa invisibile. Una donna tanto improbabile quanto reale, un'equilibrista della vita.</p>
+    <p>Partecipa a tre edizioni dell'iconica Biennale di Venezia; le sue opere sono state esposte al Pérez Art Museum di Miami, al Museo della Scienza e della Tecnologia e alla Triennale di Milano, agli Hamptons e in molte altre importanti manifestazioni quali Art Basel, Arte Fiera Bologna e MIA Photo Fair, vincendo il premio Mediolanum nel 2023.</p>
+    <p>Lavora nel fashion, nel beauty e nel design, ha all'attivo più di cento mostre in tutto il mondo e collaborazioni con i principali magazine e brand. Non mancano le iniziative di crossover con altre arti, come l'esposizione delle sue opere sui billboard di Times Square a New York.</p>
+    <h2>Libri fotografici</h2>
+    <ul>
+      <li>2025 · Malena's Eye <span>· Ed. Snap Collective</span></li>
+      <li>2022 · WomanonWomen <span>· Ed. Oberon</span></li>
+      <li>2011 · Storie di Brunch <span>· Ed. Rizzoli</span></li>
+      <li>2003 · Quotidiano Femminile <span>· Ed. Peliti&amp;Associati</span></li>
+      <li>2003 · Autoportraits <span>· Pin-Up Editions</span></li>
+      <li>2001 · Senza Babysitter <span>· Ed. Electa Mondadori</span></li>
+    </ul>
+    <details>
+      <summary>English</summary>
+      <p>Malena Mazza is among the rare photographers capable of transforming editorial and advertising commissions into enduring works of art, elevating commercial imagery into a distinctive artistic language.</p>
+      <p>Trained in cinema in Italy, she worked as assistant to renowned directors including Michelangelo Antonioni, Paolo and Vittorio Taviani and Ermanno Olmi. This cinematic foundation shaped her visual grammar before she turned to photography, embracing colour as a primary expressive medium.</p>
+      <p>Her work explores, with irony and intellectual sharpness, the aesthetic and socio-cultural transformation of women over recent decades: the woman balancing professional life, family and social expectations, while being required to embody an ideal of perfection and allure.</p>
+      <p>Mazza has participated in three editions of the Venice Biennale. Her works have been exhibited at the Pérez Art Museum Miami, the Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, the Triennale di Milano, and at Art Basel, Arte Fiera Bologna and MIA Photo Fair, where she received the Mediolanum Prize in 2023. Active across fashion, beauty and design, she has realized over one hundred exhibitions worldwide, including the presentation of her works on the billboards of Times Square.</p>
+    </details>
+  </section>
+
+  <section class="view text" id="v-press" hidden>
+    <h1>Press</h1>
+    <h2>Interviste e talk</h2>
+    <ul>
+      <li>Gazzetta di Milano <span>· Conosciamo Malena Mazza, 2023</span></li>
+      <li>Story Time <span>· Radio Canale Italia, 2023</span></li>
+      <li>Arte Padova 2023 <span>· Katia Noventa dialoga con Malena Mazza</span></li>
+      <li>Convivium Talks <span>· Il segreto è rimanere se stessi, 2022</span></li>
+      <li>Radio News 24 <span>· intervista On Air, 2021</span></li>
+      <li>Domanipress <span>· Mattia Martinelli dialoga con Malena Mazza</span></li>
+      <li>Nikon School <span>· intervista a Malena Mazza</span></li>
+      <li>Fotografica12 <span>· Canon Photo Week, incontro con Malena Mazza</span></li>
+      <li>MIA Photo Fair <span>· 2016</span></li>
+      <li>Malena Mazza sa scherzare <span>· di Giovanna Calvenzi</span></li>
+      <li>Le donne sono un elastico <span>· di Manuela Giuliano</span></li>
+      <li>Università La Sapienza e Radio Sapienza <span>· Roma</span></li>
+    </ul>
+    <h2>Televisione</h2>
+    <ul>
+      <li>MIA Fair 2018 <span>· con Vittorio Sgarbi</span></li>
+      <li>NC Awards <span>· Malena Mazza per Pittarosso</span></li>
+      <li>Foto per arredare <span>· LA7</span></li>
+      <li>XStyle <span>· Canale 5</span></li>
+      <li>Desperate Housewife <span>· Class TV Moda</span></li>
+      <li>Italia's Next Top Model <span>· Sky Uno</span></li>
+      <li>Come mi vorrei <span>· Italia 1</span></li>
+    </ul>
+  </section>
+
+  <section class="view text contact" id="v-contatti" hidden>
+    <h1>Contatti</h1>
+    <p class="big"><a href="mailto:info@malenamazza.com">info@malenamazza.com</a></p>
+    <p class="big"><a href="tel:+393931251411">+39 393 125 1411</a></p>
+    <h2>Agente</h2>
+    <p>Sfera Production</p>
+    <h2>Gallerie</h2>
+    <p>11HH · Miami, Hamptons, Palm Beach, Roma<br>AD · Firenze<br>Etherea · Genova</p>
+    <h2>Stampe fine art</h2>
+    <p>Le opere sono disponibili come stampe fine art su diversi supporti e formati, firmate, numerate e accompagnate da certificato di autenticità firmato a mano. Spedizione internazionale.</p>
+    <div class="social">
+      <a href="https://www.instagram.com/malena.mazza" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a href="https://www.facebook.com/malenamazza" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+      <a href="https://www.linkedin.com/in/malena-mazza" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      <a href="https://vimeo.com/user15844805" aria-label="Vimeo" title="Vimeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.9765 6.4168c-.105 2.338-1.739 5.5429-4.894 9.6088-3.2679 4.247-6.0258 6.3699-8.2898 6.3699-1.409 0-2.578-1.294-3.553-3.881l-1.9179-7.1138c-.719-2.584-1.488-3.878-2.312-3.878-.179 0-.806.378-1.8809 1.132l-1.129-1.457a315.06 315.06 0 003.501-3.1279c1.579-1.368 2.765-2.085 3.5539-2.159 1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.5069.5389 2.45 1.1309 3.674 1.7759 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.8679 3.434-5.7568 6.7619-5.6368 2.4729.06 3.6279 1.664 3.4929 4.7969z"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCCOvqkIcNnFg3Qjho61iYOw" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      <a href="https://it.pinterest.com/malenamazza" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg></a>
+    </div>
+  </section>
+</main>
+<footer>© Malena Mazza · tutte le immagini sono protette da copyright</footer>
+
+<div id="lb" hidden role="dialog" aria-label="Immagine ingrandita">
+  <img alt="">
+  <div class="cap"><h2></h2><p></p></div>
+  <button class="x" aria-label="Chiudi">×</button>
+  <button class="p" aria-label="Precedente">‹</button>
+  <button class="n" aria-label="Successiva">›</button>
+</div>
+
+<script>
+{
+const SETS={"fashion":[["editorials-01.jpg",1000,666],["editorials-02.jpg",1000,666],["editorials-03.jpg",1000,667],["editorials-04.jpg",1000,667],["editorials-05.jpg",1000,722],["editorials-06.jpg",1000,668],["editorials-07.jpg",1000,1128],["editorials-08.jpg",1000,667],["editorials-09.jpg",1000,667],["editorials-10.jpg",1000,667],["editorials-11.jpg",1000,667],["editorials-12.jpg",1000,667],["editorials-13.jpg",1000,667],["editorials-14.jpg",1000,667],["editorials-15.jpg",1000,667],["editorials-16.jpg",1000,667],["editorials-17.jpg",1000,1086],["editorials-18.jpg",1000,1125],["editorials-21.jpg",1000,750],["editorials-23.jpg",1000,1004],["editorials-24.jpg",1000,992],["editorials-25.jpg",1000,998]],"still-life":[["jewels-01.jpg",1000,1254],["jewels-02.jpg",1000,750],["jewels-03.jpg",1000,750],["jewels-04.jpg",1000,750],["jewels-05.jpg",952,1300],["jewels-06.jpg",567,850],["jewels-07.jpg",1000,1266],["jewels-08.jpg",1000,1267],["jewels-09.jpg",1000,1266],["jewels-10.jpg",1000,996],["jewels-11.jpg",1000,654],["jewels-12.jpg",1000,750],["jewels-13.jpg",1000,750],["jewels-14.jpg",1000,750],["jewels-15.jpg",1000,998],["jewels-16.jpg",1000,750],["jewels-17.jpg",1000,750],["jewels-18.jpg",1000,750],["jewels-19.jpg",1000,750],["jewels-20.jpg",1000,750],["jewels-21.jpg",1000,750],["jewels-22.jpg",1000,750],["jewels-23.jpg",1000,1004],["jewels-24.jpg",1000,994],["jewels-25.jpg",1000,1007]],"beauty":[["beauty-01.jpg",1000,1152],["beauty-02.jpg",1000,1071],["beauty-03.jpg",1000,666],["beauty-04.jpg",866,1300],["beauty-05.jpg",1000,856],["beauty-06.jpg",1000,1267],["beauty-07.jpg",999,653],["beauty-08.jpg",960,960],["beauty-09.jpg",1000,666],["beauty-10.jpg",1000,1263],["beauty-11.jpg",1000,667],["beauty-12.jpg",1000,667],["beauty-13.jpg",1000,667],["beauty-14.jpg",1000,667],["beauty-15.jpg",1000,962],["beauty-16.jpg",1000,667],["beauty-17.jpg",1000,750],["beauty-18.jpg",1000,744],["beauty-19.jpg",1000,750],["beauty-20.jpg",1000,750],["beauty-21.jpg",1000,750],["beauty-22.jpg",1000,750],["beauty-23.jpg",1000,750],["beauty-24.jpg",1000,750],["beauty-25.jpg",1000,710]]};
+const GAP=8;
+let cur=null,idx=0,lastW=0;
+function rowTarget(){const d=document.createElement('div');d.style.height='var(--row)';document.querySelector('main').appendChild(d);const h=d.offsetHeight;d.remove();return h}
+function build(name){
+  const g=document.querySelector(`.grid[data-set="${name}"]`);if(!g)return;
+  g.innerHTML=SETS[name].map(([f,w,h],i)=>`<button class="tile" data-i="${i}" aria-label="Apri immagine ${i+1}"><img class="wait" src="img/${f}" width="${w}" height="${h}" loading="${i<6?'eager':'lazy'}" alt="${name} ${i+1}" draggable="false"></button>`).join('');
+  g.querySelectorAll('img').forEach(m=>{const ok=()=>m.classList.remove('wait');m.complete?ok():m.addEventListener('load',ok)});
+  layout(name);
+}
+/* righe giustificate: massimo 3 foto per riga, proporzioni sempre intere */
+function layout(name){
+  const g=document.querySelector(`.grid[data-set="${name}"]`);if(!g||!g.firstChild)return;
+  layoutW(name,g,Math.floor(g.getBoundingClientRect().width)-1,0);
+}
+function layoutW(name,g,W,tries){
+  if(W<=0)return;
+  const T=rowTarget(),maxPer=innerWidth<600?1:innerWidth<=1024?2:3,tiles=[...g.children];
+  const place=(rw,h)=>{h=Math.round(h);let used=0;rw.forEach((k,j)=>{let w=Math.round(k.r*h);if(j===rw.length-1&&Math.abs(W-GAP*(rw.length-1)-used-w)<4)w=W-GAP*(rw.length-1)-used;used+=w;k.el.style.width=w+'px';k.el.style.height=h+'px'})};
+  const rows=[];let row=[],sum=0;
+  tiles.forEach((el,i)=>{const [,w,h]=SETS[name][i];row.push({el,r:w/h});sum+=w/h;
+    if(sum*T>=W-GAP*(row.length-1)||row.length>=maxPer){rows.push(row);row=[];sum=0}});
+  if(row.length)rows.push(row);
+  /* una foto sola in fondo diventerebbe enorme: prende una compagna dalla riga sopra */
+  const L=rows.length;if(maxPer>1&&L>1&&rows[L-1].length===1&&rows[L-2].length>1)rows[L-1].unshift(rows[L-2].pop());
+  rows.forEach(rw=>{const s=rw.reduce((a,k)=>a+k.r,0),free=W-GAP*(rw.length-1);place(rw,rw.length===1&&maxPer>1?Math.min(free/s,innerHeight*.86):free/s)});
+  g.dataset.w=Math.floor(g.getBoundingClientRect().width);
+  /* controllo: se una foto è scesa alla riga sotto (zoom, arrotondamenti), si rifà un poco più stretta */
+  if(rowsWrapped(tiles)&&tries<6)layoutW(name,g,W-1,tries+1);
+}
+function rowsWrapped(tiles){
+  /* una riga finisce sempre al bordo destro: se una riga si chiude prima, una foto è andata a capo */
+  const g=tiles[0].parentNode,R=g.getBoundingClientRect().right;
+  for(let i=0;i<tiles.length-1;i++){if(tiles[i+1].offsetTop>tiles[i].offsetTop&&tiles[i].getBoundingClientRect().right<R-3)return true}
+  return false;
+}
+const views=['fashion','still-life','beauty','bio','press','contatti'];
+function route(){
+  let v=location.hash.slice(1);if(!views.includes(v))v='fashion';
+  views.forEach(x=>document.getElementById('v-'+x).hidden=x!==v);
+  document.querySelectorAll('nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(SETS[v]){cur=v;const g=document.querySelector(`.grid[data-set="${v}"]`);if(!g.firstChild)build(v);else if(+g.dataset.w!==Math.floor(g.getBoundingClientRect().width))layout(v)}
+  scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+let rz;addEventListener('resize',()=>{if(innerWidth===lastW)return;lastW=innerWidth;cancelAnimationFrame(rz);rz=requestAnimationFrame(()=>cur&&layout(cur))});
+if(window.ResizeObserver)new ResizeObserver(()=>{if(!cur)return;const g=document.querySelector(`.grid[data-set="${cur}"]`);if(+g.dataset.w===Math.floor(g.getBoundingClientRect().width))return;cancelAnimationFrame(rz);rz=requestAnimationFrame(()=>layout(cur))}).observe(document.querySelector('main'));
+document.addEventListener('contextmenu',e=>{if(e.target.closest('.tile,#lb'))e.preventDefault()});
+document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+/* titolo e descrizione di ogni foto, per nome del file */
+const CAPTIONS={};
+const lt=lb.querySelector('.cap h2'),ld=lb.querySelector('.cap p');
+function show(i){const s=SETS[cur];idx=(i+s.length)%s.length;const f=s[idx][0],c=CAPTIONS[f]||{};li.src='img/'+f;
+  lt.textContent=c.t||'';
+  ld.textContent=c.d||''}
+document.querySelector('main').addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;show(+t.dataset.i);lb.hidden=false;lb.querySelector('.x').focus()});
+lb.querySelector('.x').onclick=()=>lb.hidden=true;
+lb.querySelector('.p').onclick=e=>{e.stopPropagation();show(idx-1)};
+lb.querySelector('.n').onclick=e=>{e.stopPropagation();show(idx+1)};
+lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+lastW=innerWidth;route();
+}
+</script>
+</body>
+</html>
