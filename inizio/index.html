@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malena Mazza</title>
+<meta name="description" content="Malena Mazza: art, fashion, adv.">
+<meta name="author" content="Malena Mazza">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#111}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,Futura,"Century Gothic",Helvetica,sans-serif}
+header{padding:30px max(4vw,16px) 6px;text-align:center}
+.firma{display:block;margin:0 auto;width:min(760px,88vw)}
+.firma img{display:block;width:100%;height:auto}
+nav{margin-top:14px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(28px,6vw,80px)}
+nav a{display:inline-flex;flex-direction:column;align-items:center;padding:10px 2px;text-decoration:none;font-size:clamp(15px,1.6vw,18px);letter-spacing:.06em;color:var(--ink);font-weight:300}
+nav a::after{content:attr(data-t);height:0;visibility:hidden;overflow:hidden;font-weight:500}
+nav a:hover,nav a:focus-visible{font-weight:500}
+a:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+</style>
+</head>
+<body>
+<header>
+  <h1 style="margin:0"><span class="firma"><img src="img/firma.png" alt="Malena Mazza" width="1400" height="245"></span></h1>
+  <nav aria-label="Siti di Malena Mazza"><ul>
+    <li><a href="https://www.malenamazzaarte.com" data-t="ART">ART</a></li>
+    <li><a href="https://baguray.github.io" data-t="FASHION">FASHION</a></li>
+    <li><a href="https://www.malenamazza.com" data-t="ADV">ADV</a></li>
+  </ul></nav>
+</header>
+</body>
+</html>
